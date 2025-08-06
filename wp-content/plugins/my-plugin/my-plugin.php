@@ -14,3 +14,16 @@ if (!defined('ABSPATH')) {
 
 // Debug or testing message (Not recommended in production)
 echo 'Hi from Nikhil Pandey';
+
+
+function my_plugin_activation(){
+    // This will execute when user click on activate plugin
+}
+register_activation_hook(__FILE__,'my_plugin_activation');
+
+
+function my_plugin_deactivation(){
+    // This will  execute when user click on  deactivate plugin
+}
+
+register_deactivation_hook(__FILE__,'my_plugin_deactivation');
