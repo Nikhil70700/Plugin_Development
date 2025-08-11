@@ -22,11 +22,12 @@
 /** The name of the database for WordPress */
 define( 'DB_NAME', 'plugin-devlopment' );
 
+
 /** Database username */
 define( 'DB_USER', 'root' );
 
 /** Database password */
-define( 'DB_PASSWORD', 'Loveumaa@@123' );
+define( 'DB_PASSWORD', 'nikhil@44885757' );
 
 /** Database hostname */
 define( 'DB_HOST', 'localhost' );

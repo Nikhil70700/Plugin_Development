@@ -18,6 +18,10 @@ echo 'Hi from Nikhil Pandey';
 
 function my_plugin_activation(){
     // This will execute when user click on activate plugin
+    global $wpdb,$table_prefix;
+    $wp_emp=$table_prefix.'emp';
+
+    $q="";
 }
 register_activation_hook(__FILE__,'my_plugin_activation');
 
@@ -27,3 +31,10 @@ function my_plugin_deactivation(){
 }
 
 register_deactivation_hook(__FILE__,'my_plugin_deactivation');
+
+
+
+function my_sc_fun(){
+    return 'Function Call';
+}
+add_shortcode('my-sc', 'my_sc_fun');
